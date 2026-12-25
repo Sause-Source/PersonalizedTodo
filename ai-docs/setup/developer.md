@@ -14,10 +14,8 @@ developer が準備の工程で上から順に行い、結果をこのファイ�
 | `superpowers` のスキル | テスト駆動、デバッグ、完了前の確認 | Skill ツールで `superpowers:test-driven-development` を呼び出せる | |
 | 言語・実行環境（要件で決定） | 実行とビルド | 技術が決まったら developer が書く | |
 
-足りないものは自分で導入せず、PM に返す。導入はユーザーの了承を得てから行う。
-
-- Git: PowerShell で `winget install Git.Git`
-- superpowers: Claude Code で `/plugin install superpowers@claude-plugins-official`
+足りないものは自分で導入せず、名前と導入方法を PM に返す。導入はユーザーの了承を得てから行う。Git と superpowers の導入方法は `ai-docs/setup/pm.md` にある。
+プロジェクトの中だけに入る依存パッケージは、決まった技術に必要なものなら了承なしで入れてよい。
 
 ## 2. プロジェクトの初期化
 
